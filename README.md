@@ -10,7 +10,7 @@
 - 💼 I have skills in: **React.js**, **Next.js**, **Node.js**, **Express.js**, **React Native**, **API development**, **PHP**, **JavaScript**, **Angular**, and **MongoDB**
 - 💼 Completed Internship at: **Code World Infotech** (PHP, CodeIgniter, React)
 - ⚡ Fun fact: I love turning code into real-world solutions 🚀
-- 🛠️ Tools and IDEs: Postman, Dbeaver, Github, Cursor, AntiGravity, Kiro, Figma MCP
+- 🛠️ Tools and IDEs: Postman, Dbeaver, Github, Cursor, AntiGravity, Kiro, Figma MCP, October
 
 
 🛠️ **Tech Stack**
@@ -56,6 +56,9 @@
 -🌱 GrowGrape AI (Client Project)
 Developed and deployed a modern website for GrowGrape AI. Built with React and hosted on Netlify.
 Live Site
+
+- QR Pay (Client Project)
+- Developed and deployed a QR Pay PWA for the user to create dynamic qrs.
 
 
 🏆 **Achievements**
