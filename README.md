@@ -12,13 +12,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddhesh-kulkarni-39a015266/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/siddhesh-kulkarni">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="mailto:siddheshsanjaykulkarni@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
@@ -26,15 +26,16 @@
 
 ## 👨‍💻 About Me
 
-I'm a Full Stack Developer with hands-on experience building and maintaining production-grade web applications and multi-tenant SaaS platforms.
+I'm a Full Stack Developer with hands-on experience building and maintaining production-grade web applications, multi-tenant SaaS platforms, and client projects.
 
-- 💼 Previously worked as a **Full Stack Developer at BharatGo**.
-- 🚀 Experienced in building scalable applications using **React.js, Next.js, Node.js, and PostgreSQL**.
-- 🔗 Worked on **ONDC integrations, PhonePe payments, webhooks, and POS systems**.
-- ☁️ Experience with **AWS EC2 deployments, CI/CD, and production support**.
-- 🌱 Interested in AI-powered applications, cloud technologies, and system architecture.
-- 🛠️ Enjoy working across frontend, backend, APIs, databases, and deployment.
+- 💼 Full Stack Developer with professional experience at BharatGo.
+- 🚀 Experienced in React.js, Next.js, Node.js, Express.js, and PostgreSQL.
+- 🏢 Worked on multi-tenant SaaS platforms and e-commerce solutions.
+- 🔗 Experience with ONDC integrations, PhonePe payments, webhooks, and POS systems.
+- ☁️ Worked with AWS services and cloud deployments.
+- 🤖 Interested in AI-powered applications and AI-assisted development.
 - 🎓 Master of Computer Science – Sangameshwar College, Solapur.
+- ⚡ I enjoy turning ideas into real-world digital solutions.
 
 ---
 
@@ -42,66 +43,87 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 
 ### 🌐 Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-black?style=flat&logo=threedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Three.js-black?style=flat&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
+</p>
 
 ### ⚙️ Backend & API Development
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat)
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat" />
+</p>
 
-### 🗄️ Databases
+### 🗄️ Databases & Caching
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" />
+</p>
 
-### 💳 Payments & E-commerce
+### ☁️ AWS, Cloud & DevOps
 
-![ONDC](https://img.shields.io/badge/ONDC-Open_Commerce-0066CC?style=flat)
-![PhonePe](https://img.shields.io/badge/PhonePe-Payments-5F259F?style=flat)
-![Webhooks](https://img.shields.io/badge/Webhooks-Integration-555555?style=flat)
-![PWA](https://img.shields.io/badge/Progressive_Web_Apps-5A0FC8?style=flat)
+<p>
+  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazon-ec2&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat&logo=awsamplify&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat&logo=amazons3&logoColor=white" />
+  <img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=flat&logo=amazoncloudfront&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_RDS-527FFF?style=flat&logo=amazonrds&logoColor=white" />
+  <img src="https://img.shields.io/badge/CodeArtifact-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/Secrets_Manager-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git- F05032?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+</p>
 
-### ☁️ Cloud, DevOps & Tools
+### 💳 Payments & Commerce
 
-![AWS](https://img.shields.io/badge/AWS_EC2-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-Deployment-2088FF?style=flat)
+<p>
+  <img src="https://img.shields.io/badge/ONDC-Open_Commerce-0066CC?style=flat" />
+  <img src="https://img.shields.io/badge/PhonePe-Payments-5F259F?style=flat" />
+  <img src="https://img.shields.io/badge/Webhooks-Integration-555555?style=flat" />
+  <img src="https://img.shields.io/badge/POS_Systems-Retail-008080?style=flat" />
+  <img src="https://img.shields.io/badge/UPI_QR_Payments-4CAF50?style=flat" />
+  <img src="https://img.shields.io/badge/PWA-Progressive_Web_Apps-5A0FC8?style=flat" />
+</p>
 
-### 🤖 AI-Assisted Development Tools
+### 🔧 Development Tools
 
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
-![Kiro](https://img.shields.io/badge/Kiro-AI_IDE-6C63FF?style=flat)
-![Antigravity](https://img.shields.io/badge/Antigravity-AI_Tool-333333?style=flat)
-![Bolt](https://img.shields.io/badge/Bolt.new-AI_Development-000000?style=flat)
+<p>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=flat" />
+  <img src="https://img.shields.io/badge/Ngrok-1F1E37?style=flat&logo=ngrok&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kiro-AI_IDE-6C63FF?style=flat" />
+  <img src="https://img.shields.io/badge/Antigravity-AI_Tool-333333?style=flat" />
+  <img src="https://img.shields.io/badge/Bolt.new-AI_Development-000000?style=flat" />
+</p>
 
 ---
 
 ## 💼 Professional Experience
 
 ### Full Stack Developer | BharatGo
-**June 2025 – December 2026**
+**June 2025 – Present**
 
 - Built and maintained a multi-tenant SaaS platform using React.js, Next.js, Node.js, and PostgreSQL.
 - Integrated ONDC into the seller platform, enabling sellers to list and transact through the open commerce network.
 - Managed releases, task allocation, progress tracking, release validation, and deployment coordination.
 - Developed Mobile POS features, including Bluetooth printer integration for customer invoices.
 - Integrated PhonePe payments and implemented webhooks for real-time payment status updates.
-- Deployed applications on AWS EC2 and worked on CI/CD pipelines and environment configuration.
+- Worked on AWS EC2 deployments, CI/CD pipelines, and environment configuration.
 - Handled production debugging and customer-reported issues.
 
 ### Web Developer | CodeWorld Infotech Pvt. Ltd.
@@ -116,6 +138,7 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 ## 🚀 Featured Projects
 
 ### 1. Taginus Innovations – Corporate Website & Digital Platform
+
 **October 2026 – November 2026**
 
 - Architected and developed a production corporate website using Next.js, Tailwind CSS, and Three.js.
@@ -123,7 +146,10 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 - Implemented SEO, AEO, and GEO optimization.
 - Added structured metadata, Open Graph, canonical URLs, geotags, and FAQ-driven content.
 
+🔗 **Live Website:** https://taginusinnovations.in/
+
 ### 2. QR Pay Manager – Dynamic UPI QR Payment PWA
+
 **May 2026 – July 2026**
 
 - Developed a Next.js Progressive Web App with a Node.js backend.
@@ -131,7 +157,10 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 - Implemented multiple labeled UPI IDs, amount-based QR generation, and payment history.
 - Built offline capabilities with secure 5-digit PIN login.
 
+🔗 **Live Website:** https://dynamic-qr-pwa.netlify.app/
+
 ### 3. GrowGrape.AI – Sustainable Viticulture Solutions
+
 **February 2026 – April 2026**
 
 - Built an AI-powered advisory application using Next.js and Node.js.
@@ -139,7 +168,10 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 - Worked on the platform's roadmap for satellite-data integration and crop monitoring.
 - Presented the platform to the Ministry of Agriculture and Farmers Welfare, Government of India.
 
+🔗 **Live Website:** https://growgrape-ai.in/
+
 ### 4. Easy Satellite App – Real-Time Satellite Tracking
+
 **December 2024 – April 2025**
 
 - Developed a cross-platform mobile application using React Native.
@@ -148,6 +180,16 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 - Built a 3D Earth visualization using Three.js.
 - Enabled tracking of 35 satellites across LEO, MEO, and GEO orbits.
 - Conducted a user survey in which 94% of 17 respondents said the app improved their understanding of satellites.
+
+---
+
+## 🌐 Personal Portfolio
+
+<p align="center">
+  <a href="https://siddhesh-dev.netlify.app/">
+    <img src="https://img.shields.io/badge/Explore_My_Portfolio-Visit_Website-0A66C2?style=for-the-badge&logo=netlify&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -170,37 +212,44 @@ Sangameshwar College, Solapur
 
 ---
 
-## 📜 Certifications
-
-- React Bootcamp – LetsUpgrade.in
-- JavaScript Bootcamp – LetsUpgrade.in
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=siddhesh-kulkarni&show_icons=true&theme=radical&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhesh-kulkarni&layout=compact&theme=radical&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=siddhesh-kulkarni&show_icons=true&theme=radical&hide_border=true&rank_icon=github" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhesh-kulkarni&layout=compact&theme=radical&hide_border=true" height="180" />
 </p>
+
+### 🔥 Contribution Streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddhesh-kulkarni&theme=radical&hide_border=true" />
+</p>
+
+### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddhesh-kulkarni&theme=react-dark&hide_border=true&area=true" width="100%" />
+</p>
+
+### 🗂️ GitHub Profile Summary
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siddhesh-kulkarni&theme=radical" width="100%" />
 </p>
 
 ---
 
 ## 📫 Let's Connect
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/siddhesh-kulkarni-39a015266/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:siddheshsanjaykulkarni@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/siddhesh-kulkarni">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:siddheshsanjaykulkarni@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
