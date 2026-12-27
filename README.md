@@ -4,10 +4,11 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Siddhesh Kulkarni</h1>
+
 <h3 align="center">Full Stack Developer | React.js | Next.js | Node.js</h3>
 
 <p align="center">
-  Building scalable web applications, SaaS platforms, and practical digital solutions.
+  Building scalable web applications, SaaS platforms and practical digital solutions.
 </p>
 
 <p align="center">
@@ -22,17 +23,22 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=siddhesh-kulkarni&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/siddhesh-kulkarni?label=FOLLOWERS&style=for-the-badge&color=blue" />
+</p>
+
 ---
 
 ## 👨‍💻 About Me
 
 I'm a Full Stack Developer with hands-on experience building and maintaining production-grade web applications, multi-tenant SaaS platforms, and client projects.
 
-- 💼 Full Stack Developer with professional experience at BharatGo.
+- 💼 Previously worked as a Full Stack Developer at BharatGo.
 - 🚀 Experienced in React.js, Next.js, Node.js, Express.js, and PostgreSQL.
 - 🏢 Worked on multi-tenant SaaS platforms and e-commerce solutions.
 - 🔗 Experience with ONDC integrations, PhonePe payments, webhooks, and POS systems.
-- ☁️ Worked with AWS services and cloud deployments.
+- ☁️ Experience with AWS cloud services and deployments.
 - 🤖 Interested in AI-powered applications and AI-assisted development.
 - 🎓 Master of Computer Science – Sangameshwar College, Solapur.
 - ⚡ I enjoy turning ideas into real-world digital solutions.
@@ -54,13 +60,13 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" />
 </p>
 
-### ⚙️ Backend & API Development
+### ⚙️ Backend & APIs
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat" />
 </p>
 
@@ -76,15 +82,15 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 ### ☁️ AWS, Cloud & DevOps
 
 <p>
-  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazon-ec2&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat&logo=amazonec2&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS_Amplify-FF9900?style=flat&logo=awsamplify&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS_S3-569A31?style=flat&logo=amazons3&logoColor=white" />
-  <img src="https://img.shields.io/badge/CloudFront-8C4FFF?style=flat&logo=amazoncloudfront&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_CloudFront-8C4FFF?style=flat&logo=amazoncloudfront&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS_RDS-527FFF?style=flat&logo=amazonrds&logoColor=white" />
-  <img src="https://img.shields.io/badge/CodeArtifact-232F3E?style=flat&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Secrets_Manager-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_CodeArtifact-232F3E?style=flat&logo=amazonaws&logoColor=white" />
+  <img src="https://img.shields.io/badge/AWS_Secrets_Manager-232F3E?style=flat&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git- F05032?style=flat&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
 </p>
 
@@ -104,11 +110,9 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 <p>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/DBeaver-382923?style=flat" />
-  <img src="https://img.shields.io/badge/Ngrok-1F1E37?style=flat&logo=ngrok&logoColor=white" />
   <img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" />
   <img src="https://img.shields.io/badge/Kiro-AI_IDE-6C63FF?style=flat" />
   <img src="https://img.shields.io/badge/Antigravity-AI_Tool-333333?style=flat" />
-  <img src="https://img.shields.io/badge/Bolt.new-AI_Development-000000?style=flat" />
 </p>
 
 ---
@@ -116,70 +120,59 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 ## 💼 Professional Experience
 
 ### Full Stack Developer | BharatGo
-**June 2025 – Present**
 
 - Built and maintained a multi-tenant SaaS platform using React.js, Next.js, Node.js, and PostgreSQL.
-- Integrated ONDC into the seller platform, enabling sellers to list and transact through the open commerce network.
-- Managed releases, task allocation, progress tracking, release validation, and deployment coordination.
-- Developed Mobile POS features, including Bluetooth printer integration for customer invoices.
-- Integrated PhonePe payments and implemented webhooks for real-time payment status updates.
+- Integrated ONDC into the seller platform.
+- Worked on PhonePe payment gateway integration and payment webhooks.
+- Developed POS features, including Bluetooth printer integration.
+- Managed releases, validation, deployment coordination, and production support.
 - Worked on AWS EC2 deployments, CI/CD pipelines, and environment configuration.
-- Handled production debugging and customer-reported issues.
 
 ### Web Developer | CodeWorld Infotech Pvt. Ltd.
-**June 2024 – December 2024**
 
-- Developed dynamic, database-driven web applications for live clients.
+- Developed dynamic, database-driven web applications for clients.
 - Worked with PHP and CodeIgniter.
-- Managed hosting, file deployment, and database configuration through cPanel.
+- Managed hosting, file deployment, and database configuration.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Taginus Innovations – Corporate Website & Digital Platform
+### 1. Taginus Innovations
 
-**October 2026 – November 2026**
+Corporate website and digital platform developed using Next.js, Tailwind CSS, and Three.js.
 
-- Architected and developed a production corporate website using Next.js, Tailwind CSS, and Three.js.
-- Built an interactive, responsive, mobile-first UI covering 7 business verticals.
-- Implemented SEO, AEO, and GEO optimization.
-- Added structured metadata, Open Graph, canonical URLs, geotags, and FAQ-driven content.
+- Built responsive interfaces covering multiple business verticals.
+- Implemented SEO, AEO, GEO, and structured metadata.
 
-🔗 **Live Website:** https://taginusinnovations.in/
+🔗 [Visit Website](https://taginusinnovations.in/)
 
-### 2. QR Pay Manager – Dynamic UPI QR Payment PWA
+### 2. QR Pay Manager
 
-**May 2026 – July 2026**
+Dynamic UPI QR payment Progressive Web App.
 
-- Developed a Next.js Progressive Web App with a Node.js backend.
-- Enabled local shops to generate dynamic UPI QR codes without requiring standard POS terminals.
-- Implemented multiple labeled UPI IDs, amount-based QR generation, and payment history.
-- Built offline capabilities with secure 5-digit PIN login.
+- Built using Next.js and Node.js.
+- Supports dynamic QR generation, multiple UPI IDs, and payment history.
+- Includes offline capabilities and PIN-based access.
 
-🔗 **Live Website:** https://dynamic-qr-pwa.netlify.app/
+🔗 [Visit Website](https://dynamic-qr-pwa.netlify.app/)
 
-### 3. GrowGrape.AI – Sustainable Viticulture Solutions
+### 3. GrowGrape.AI
 
-**February 2026 – April 2026**
+AI-powered agricultural advisory platform.
 
-- Built an AI-powered advisory application using Next.js and Node.js.
-- Developed AI-driven workflows to help grape farmers with cultivation-related queries, disease identification, and pest analysis.
-- Worked on the platform's roadmap for satellite-data integration and crop monitoring.
-- Presented the platform to the Ministry of Agriculture and Farmers Welfare, Government of India.
+- Built using Next.js and Node.js.
+- Helps grape farmers with cultivation-related queries, disease identification, and pest analysis.
 
-🔗 **Live Website:** https://growgrape-ai.in/
+🔗 [Visit Website](https://growgrape-ai.in/)
 
-### 4. Easy Satellite App – Real-Time Satellite Tracking
+### 4. Easy Satellite App
 
-**December 2024 – April 2025**
+React Native mobile application for satellite tracking.
 
-- Developed a cross-platform mobile application using React Native.
-- Implemented user and admin authentication.
-- Integrated satellite.js and CelesTrak TLE data to calculate satellite positions.
-- Built a 3D Earth visualization using Three.js.
-- Enabled tracking of 35 satellites across LEO, MEO, and GEO orbits.
-- Conducted a user survey in which 94% of 17 respondents said the app improved their understanding of satellites.
+- Integrated satellite.js and CelesTrak TLE data.
+- Implemented 3D Earth visualization using Three.js.
+- Supports tracking satellites across LEO, MEO, and GEO orbits.
 
 ---
 
@@ -187,36 +180,25 @@ I'm a Full Stack Developer with hands-on experience building and maintaining pro
 
 <p align="center">
   <a href="https://siddhesh-dev.netlify.app/">
-    <img src="https://img.shields.io/badge/Explore_My_Portfolio-Visit_Website-0A66C2?style=for-the-badge&logo=netlify&logoColor=white" />
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-VISIT_WEBSITE-0A66C2?style=for-the-badge&logo=netlify&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## 🏆 Achievements
-
-- 🥈 **2nd Place** – Dexter National Programming Competition, PAH Solapur University (2024).
-- 🥈 **2nd Place** – Research Paper Presentation, International Conference, Vijaypur (2023).
-
----
-
-## 🎓 Education
-
-**Master of Computer Science**  
-Sangameshwar College, Solapur  
-2023 – 2025 | CGPA: 9.36
-
-**Bachelor of Science in Electronics**  
-Sangameshwar College, Solapur  
-2020 – 2023 | CGPA: 9.95
-
----
-
-## 📊 GitHub Statistics
+## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=siddhesh-kulkarni&show_icons=true&theme=radical&hide_border=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhesh-kulkarni&layout=compact&theme=radical&hide_border=true" height="180" />
+  <img src="https://github-profile-trophy.vercel.app/?username=siddhesh-kulkarni&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" width="100%" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=siddhesh-kulkarni&show_icons=true&theme=radical&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhesh-kulkarni&layout=compact&theme=radical&hide_border=true" />
 </p>
 
 ### 🔥 Contribution Streak
@@ -228,17 +210,10 @@ Sangameshwar College, Solapur
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddhesh-kulkarni&theme=react-dark&hide_border=true&area=true" width="100%" />
-</p>
-
-### 🗂️ GitHub Profile Summary
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=siddhesh-kulkarni&theme=radical" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddhesh-kulkarni&theme=react-dark&hide_border=true&area=true&custom_title=Siddhesh's%20Contribution%20Graph" width="100%" />
 </p>
 
 ---
-
 
 ## 🐍 Watch My Contributions Get Eaten!
 
@@ -253,12 +228,30 @@ Sangameshwar College, Solapur
   </picture>
 </p>
 
+---
+
+## 🏆 Achievements
+
+- 🥈 2nd Place – Dexter National Programming Competition, PAH Solapur University (2024).
+- 🥈 2nd Place – Research Paper Presentation, International Conference, Vijaypur (2023).
+
+---
+
+## 🎓 Education
+
+**Master of Computer Science**  
+Sangameshwar College, Solapur
+
+**Bachelor of Science in Electronics**  
+Sangameshwar College, Solapur
+
+---
 
 ## 📫 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddhesh-kulkarni-39a015266/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/siddhesh-kulkarni">
     <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -269,5 +262,5 @@ Sangameshwar College, Solapur
 </p>
 
 <p align="center">
-  <i>"Turning ideas into practical digital solutions, one line of code at a time."</i> 🚀
+  <i>Turning ideas into practical digital solutions, one line of code at a time. 🚀</i>
 </p>
