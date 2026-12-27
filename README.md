@@ -184,49 +184,6 @@ React Native mobile application for satellite tracking.
   </a>
 </p>
 
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=siddhesh-kulkarni&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" width="100%" />
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=siddhesh-kulkarni&show_icons=true&theme=radical&hide_border=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhesh-kulkarni&layout=compact&theme=radical&hide_border=true" />
-</p>
-
-### 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddhesh-kulkarni&theme=radical&hide_border=true" />
-</p>
-
-### 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddhesh-kulkarni&theme=react-dark&hide_border=true&area=true&custom_title=Siddhesh's%20Contribution%20Graph" width="100%" />
-</p>
-
----
-
-## 🐍 Watch My Contributions Get Eaten!
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg">
-    <img alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg">
-  </picture>
-</p>
 
 ---
 
@@ -246,6 +203,49 @@ Sangameshwar College, Solapur
 Sangameshwar College, Solapur
 
 ---
+<!-- ---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=siddhesh-kulkarni&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" width="100%" />
+</p>
+
+--- -->
+
+<!-- ## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=siddhesh-kulkarni&show_icons=true&theme=radical&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhesh-kulkarni&layout=compact&theme=radical&hide_border=true" />
+</p> -->
+
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddhesh-kulkarni&theme=radical&hide_border=true" />
+</p>
+
+<!-- ### 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=siddhesh-kulkarni&theme=react-dark&hide_border=true&area=true&custom_title=Siddhesh's%20Contribution%20Graph" width="100%" />
+</p> -->
+
+---
+
+## 🐍 Watch My Contributions Get Eaten!
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg">
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg">
+  </picture>
+</p>
 
 ## 📫 Let's Connect
 
