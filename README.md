@@ -253,7 +253,7 @@ Sangameshwar College, Solapur
   </picture>
 </p>
 
-## 📫 Let's Connect
+## 📫 Let's Connect with me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddhesh-kulkarni-39a015266/">
@@ -270,3 +270,4 @@ Sangameshwar College, Solapur
 <p align="center">
   <i>Turning ideas into practical digital solutions, one line of code at a time. 🚀</i>
 </p>
+
