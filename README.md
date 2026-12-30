@@ -234,16 +234,22 @@ Sangameshwar College, Solapur
 
 ---
 
-## 🐍 Watch My Contributions Get Eaten!
+<h2>🐍 Watch My Contributions Get Eaten!</h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
+    <source
+      media="(prefers-color-scheme: dark)"
       srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg">
-    <img alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg">
+
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake-light.svg">
+
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg"
+      width="100%">
   </picture>
 </p>
 
