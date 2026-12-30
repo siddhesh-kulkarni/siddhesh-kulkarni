@@ -234,26 +234,17 @@ Sangameshwar College, Solapur
 
 ---
 
-<h2>🐍 Watch My Contributions Get Eaten!</h2>
+## 🐍 Watch My Contributions Get Eaten!
 
 <p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg">
-
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake-light.svg">
-
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg"
-      width="100%">
-  </picture>
+  <img
+    src="https://raw.githubusercontent.com/siddhesh-kulkarni/siddhesh-kulkarni/output/github-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
 
-## 📫 Let's Connect with me
+## 📫 Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/siddhesh-kulkarni-39a015266/">
@@ -270,4 +261,3 @@ Sangameshwar College, Solapur
 <p align="center">
   <i>Turning ideas into practical digital solutions, one line of code at a time. 🚀</i>
 </p>
-
